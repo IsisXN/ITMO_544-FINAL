@@ -1,0 +1,8 @@
+{
+  "s3_bucket": "resume-parser-bucket-1765337473",
+  "iam_role": "ResumeParserEC2Role",
+  "backend_instance_id": "i-0f4b7b68f1afc4e6f",
+  "backend_public_ip": "3.149.26.112",
+  "frontend_instance_id": "i-01cd907ff29cccc87",
+  "frontend_public_ip": "18.220.77.18"
+}
